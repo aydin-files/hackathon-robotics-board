@@ -1,0 +1,79 @@
+h1, h2, h3, h4, p, img, a, nav, label {
+     text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+h1 {
+  text-align: center;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: darkblue;
+}
+
+
+img, png, gif, nav, a {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+link {
+  color: Black;
+  padding: 12px 16px;
+    position: right;
+}
+
+
+
+
+
+
+.maininfo {
+   display: flex;
+margin-bottom: 50px;
+}
+
+
+#To-Do{
+   background-color: rgba(253, 253, 150, 0.454);
+   border: 4px solid black;
+   padding: 10px;
+   text-align: center;
+   border-radius: 10px;
+   margin: 10px;
+   width: 250px;
+}
+
+
+#InProgress{
+   background-color: rgba(174, 198, 207, 0.454);
+   border: 4px solid black;
+   padding: 10px;
+   text-align: center;
+   border-radius: 10px;
+   margin: 10px;
+   width: 250px;
+}
+
+
+#Completed{
+   background-color: rgba(119, 221, 119, 0.454);
+   border: 4px solid black;
+   padding: 10px;
+   text-align: center;
+   border-radius: 10px;
+   margin: 10px;
+   width: 250px;
+}
+
+
+
+
+
+
+
+

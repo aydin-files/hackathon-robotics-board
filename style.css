@@ -33,8 +33,9 @@ link {
 
 
 .maininfo {
-   display: flex;
+display: flex;
 margin-bottom: 50px;
+justify-content: center;
 }
 
 
@@ -42,38 +43,9 @@ margin-bottom: 50px;
    background-color: rgba(253, 253, 150, 0.454);
    border: 4px solid black;
    padding: 10px;
-   text-align: center;
+   margin-inline: auto;
+   text-align: auto;
    border-radius: 10px;
    margin: 10px;
-   width: 250px;
+   width: 400px;
 }
-
-
-#InProgress{
-   background-color: rgba(174, 198, 207, 0.454);
-   border: 4px solid black;
-   padding: 10px;
-   text-align: center;
-   border-radius: 10px;
-   margin: 10px;
-   width: 250px;
-}
-
-
-#Completed{
-   background-color: rgba(119, 221, 119, 0.454);
-   border: 4px solid black;
-   padding: 10px;
-   text-align: center;
-   border-radius: 10px;
-   margin: 10px;
-   width: 250px;
-}
-
-
-
-
-
-
-
-
